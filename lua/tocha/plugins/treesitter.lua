@@ -21,6 +21,7 @@ return {
 				"tsx",
 				"yaml",
 				"prisma",
+				"go",
 				"markdown",
 				"graphql",
 				"bash",

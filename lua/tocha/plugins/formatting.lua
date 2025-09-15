@@ -18,6 +18,12 @@ return {
 				lua = { "stylua" },
 				python = { "isort", "black" },
 				rust = { "rustfmt" },
+				sql = { "sql_formatter" },
+			},
+			formatters = {
+				sql_formatter = {
+					args = { "--config", '{"keywordCase": "upper", "tabWidth": 2}' },
+				},
 			},
 			format_on_save = {
 				lsp_fallback = true,
