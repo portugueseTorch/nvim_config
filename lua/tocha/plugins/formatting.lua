@@ -17,10 +17,12 @@ return {
 				graphql = { "prettier" },
 				lua = { "stylua" },
 				python = { "isort", "black" },
-				rust = { "rustfmt" },
 				sql = { "sql_formatter" },
 			},
 			formatters = {
+				prettier = {
+					command = vim.fn.stdpath("data") .. "/mason/bin/prettier",
+				},
 				sql_formatter = {
 					args = { "--config", '{"keywordCase": "upper", "tabWidth": 2}' },
 				},
