@@ -6,12 +6,12 @@ return {
 
 		conform.setup({
 			formatters_by_ft = {
-				javascript = { "prettier" },
-				typescript = { "prettier" },
-				javascriptreact = { "prettier" },
-				typescriptreact = { "prettier" },
+				javascript = { "oxfmt" },
+				typescript = { "oxfmt" },
+				javascriptreact = { "oxfmt" },
+				typescriptreact = { "oxfmt" },
 				html = { "prettier" },
-				json = { "prettier" },
+				json = { "oxfmt" },
 				yaml = { "prettier" },
 				markdown = { "prettier" },
 				graphql = { "prettier" },
@@ -25,6 +25,12 @@ return {
 				},
 				sql_formatter = {
 					args = { "--config", '{"keywordCase": "upper", "tabWidth": 2}' },
+				},
+				-- oxfmt has no stdin support; it formats files in-place.
+				-- Override conform's default (--stdin-filepath) to tempfile mode.
+				oxfmt = {
+					args = { "$FILENAME" },
+					stdin = false,
 				},
 			},
 			format_on_save = {

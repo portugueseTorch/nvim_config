@@ -43,6 +43,7 @@ return {
 					cmp = true,
 					gitsigns = true,
 					nvimtree = true,
+					telescope = { enabled = true },
 					treesitter = true,
 					notify = false,
 					mini = {

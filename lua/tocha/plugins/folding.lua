@@ -20,6 +20,7 @@ return {
 		})
 
 		local map = vim.keymap.set
+		map("n", "<leader>co", "za", { desc = "Toggle fold under cursor", remap = true })
 		map("n", "zR", ufo.openAllFolds, { desc = "Open all folds" })
 		map("n", "zM", ufo.closeAllFolds, { desc = "Close all folds" })
 		map("n", "zr", ufo.openFoldsExceptKinds, { desc = "Open folds except kinds" })
